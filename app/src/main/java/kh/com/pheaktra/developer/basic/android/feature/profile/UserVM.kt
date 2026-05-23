@@ -1,4 +1,4 @@
-package kh.com.pheaktra.developer.basic.android.feature.profile.profile
+package kh.com.pheaktra.developer.basic.android.feature.profile
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

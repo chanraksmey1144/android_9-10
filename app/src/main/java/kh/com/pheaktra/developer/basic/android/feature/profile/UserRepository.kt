@@ -1,4 +1,4 @@
-package kh.com.pheaktra.developer.basic.android.feature.profile.profile
+package kh.com.pheaktra.developer.basic.android.feature.profile
 
 import kh.com.pheaktra.developer.basic.android.model.UserModel
 import kotlinx.coroutines.delay

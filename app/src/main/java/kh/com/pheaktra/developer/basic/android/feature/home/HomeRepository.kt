@@ -1,4 +1,4 @@
-package kh.com.pheaktra.developer.basic.android.feature.home.home
+package kh.com.pheaktra.developer.basic.android.feature.home
 
 import kh.com.pheaktra.developer.basic.android.model.ComponentModel
 import kh.com.pheaktra.developer.basic.android.navigation.AccessPhotoMultipleScreen

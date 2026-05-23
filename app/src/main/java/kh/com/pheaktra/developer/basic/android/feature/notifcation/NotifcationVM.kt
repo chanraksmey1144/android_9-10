@@ -1,4 +1,4 @@
-package kh.com.pheaktra.developer.basic.android.feature.notifcation.notifcation
+package kh.com.pheaktra.developer.basic.android.feature.notifcation
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope

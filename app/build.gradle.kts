@@ -7,14 +7,12 @@ plugins {
 
 android {
     namespace = "kh.com.pheaktra.developer.basic.android"
-    compileSdk {
-        version = release(36)
-    }
+    compileSdk = 35
 
     defaultConfig {
         applicationId = "kh.com.pheaktra.developer.basic.android"
         minSdk = 29
-        targetSdk = 36
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
 
@@ -68,9 +66,8 @@ dependencies {
     implementation(libs.retrofit.converter.gson)
     implementation(libs.logging.interceptor)
 
-    implementation(libs.org.jetbrains.kotlinx.serialization.json)
-//    implementation(libs.retrofit2.kotlinx.serialization.converter)
-    implementation(libs.jakewharton.retrofit2.kotlinx.serialization.converter)
+    implementation(libs.kotlinx.serialization)
+    implementation(libs.retrofit2.kotlinx.serialization.converter)
 
     implementation(libs.androidx.media3.exoplayer)
     implementation(libs.androidx.media3.ui)
